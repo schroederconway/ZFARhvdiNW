@@ -1,0 +1,24 @@
+```python
+import random
+
+my_list = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+random.shuffle(my_list)
+print(my_list)
+
+for i in range(10):
+    num = random.randint(1, 100)
+    if num % 2 == 0:
+        print(f"{num} is even")
+    else:
+        print(f"{num} is odd")
+
+random_float = random.uniform(1, 10)
+print(f"Random float: {random_float}")
+
+random_choice = random.choice(['apple', 'banana', 'orange', 'grape'])
+print(f"Random choice: {random_choice}")
+
+random_seed = random.seed(42)
+random_num = random.random()
+print(f"Random number with seed 42: {random_num}")
+```
